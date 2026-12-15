@@ -39,3 +39,5 @@ Rockpicks was developed entirely by me as a solo project. I was responsible for 
 👨‍💻 Author
 
 Cauê Parise
+
+Note: I wasn't able to include the packed version of the game. However, since this repository is mainly a demonstration of how I plan to organize the README and repository structure for a larger future project, I've decided to leave it out for now.
